@@ -1,3 +1,19 @@
+# Rider / JetBrains
+.idea/
+*.slnx
+*.sln
+
+# .NET 编译产物
+bin/
+obj/
+Debug/
+Release/
+
+# 其他
+.vscode/
+*.user
+*.suo
+
 # Build results
 [Dd]ebug/
 [Dd]ebugPublic/
